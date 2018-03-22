@@ -2,4 +2,4 @@
 
 ## 微信小程序
 
-- [wei-ui](https://github.com/Tencent/weui-wxss)
+- [weui](https://github.com/Tencent/weui-wxss)
